@@ -6,6 +6,8 @@ I build **AI-first products and automation systems** — from architecture and A
 
 My current focus is on **AI agents, RAG, applied ML and SaaS products** connected to real business operations.
 
+*Most production code lives in private client and SaaS repositories. Currently focused on MVP validation, product discovery, and model evaluation.*
+
 ## Currently building
 - **On-Device LLM Fine-Tuning** — LoRA adapters on mobile edge, backed by cloud-based RAG integration
 - **Shelves Depletion ML Model** — Model training (YOLO), instance segmentation, business insights, and recommendation engines
@@ -31,7 +33,7 @@ Specialized AI agents for architecture, coding, testing, security and deployment
 
 `LLMs` · `RAG` · `Embeddings` · `Computer Vision` · `n8n`
 
-`PHP` · `JavaScript / TypeScript` · `C#` · `Linux` · `Cloudflare`· `Terraform`
+`PHP` · `JavaScript / TypeScript` · `C#` · `Linux` · `Cloudflare` · `Terraform`
 
 ## Beyond the model
 
@@ -43,4 +45,4 @@ The model is one component of the product, not the entire product.
 
 ## Connect
 
-[Portfolio](https://www.estudio710.com/es/)
+[Portfolio](https://fperegrina.3dexpo.net/) · [LinkedIn](https://www.linkedin.com/in/franciscojperegrinap-aiaugmenteddeveloper/)
